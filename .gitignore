@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local user config & runtime state
+config.json
+unread_state.json
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db

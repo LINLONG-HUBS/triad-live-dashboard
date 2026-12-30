@@ -1,0 +1,57 @@
+{
+  "title": "Triad Live Dashboard",
+  "header_title": "三端实时调度看板",
+  "refresh_ms": 3000,
+  "font_family": "Microsoft YaHei UI",
+  "agents": [
+    {
+      "key": "agent_a",
+      "label": "待 Agent A",
+      "keywords": ["Agent A", "AgentA", "Claude"],
+      "fg": "#F7C95B",
+      "bg": "#342B15",
+      "border": "#806623",
+      "copy_template": "Agent A，{prefix}#{id} 轮到你处理啦：{topic}"
+    },
+    {
+      "key": "agent_b",
+      "label": "待 Agent B",
+      "keywords": ["Agent B", "AgentB", "GPT"],
+      "fg": "#C38FFF",
+      "bg": "#281D3D",
+      "border": "#6645A3",
+      "copy_template": "Agent B，{prefix}#{id} 到你这边了：{topic}"
+    },
+    {
+      "key": "agent_c",
+      "label": "待 Agent C",
+      "keywords": ["Agent C", "AgentC", "DeepSeek"],
+      "fg": "#5BC0FF",
+      "bg": "#162A3E",
+      "border": "#2F6C9B",
+      "copy_template": "Agent C，{prefix}#{id} 交给你复核啦：{topic}"
+    }
+  ],
+  "workspaces": [
+    {
+      "id": "alpha",
+      "name": "示例工作区 Alpha",
+      "subtitle": "核心研发 · 通用协作演示",
+      "accent": "#F7C95B",
+      "copy_prefix": "",
+      "log_path": "sample_workspace/alpha/WORKSTATION_LOG.md",
+      "archive_dir": "sample_workspace/alpha/archives",
+      "archive_glob": "WORKSTATION_LOG-*.md"
+    },
+    {
+      "id": "beta",
+      "name": "示例工作区 Beta",
+      "subtitle": "界面与文档 · 通用协作演示",
+      "accent": "#C38FFF",
+      "copy_prefix": "[Beta] ",
+      "log_path": "sample_workspace/beta/WORKSTATION_LOG.md",
+      "archive_dir": "sample_workspace/beta/archives",
+      "archive_glob": "WORKSTATION_LOG-*.md"
+    }
+  ]
+}
